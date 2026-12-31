@@ -1,0 +1,7 @@
+# Large files exceeding GitHub's 100 MB limit
+Stock_Data.csv
+outputs/1796320651000039900/equity_curve.csv
+
+# Python cache
+__pycache__/
+*.pyc
