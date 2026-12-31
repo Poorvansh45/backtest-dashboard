@@ -1,0 +1,344 @@
+symbol,index_memberships,data_available,sector_mapped,sector,first_price_date,last_price_date,weekly_bars_in_period,sector_history_end,missing_reason
+3BBLACKBIO,Diagnostics,True,False,,2026-04-20,2026-12-01,33.0,2026-10-23,No Sector-Xpert mapping
+AADHARHFC,Affordable Housing Finance,True,False,,2024-05-15,2026-12-01,134.0,2026-10-23,No Sector-Xpert mapping
+AAVAS,Affordable Housing Finance,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ABB,Transformer / CRGO,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ABDL,Alcoholic Beverages,True,False,,2024-07-02,2026-12-01,127.0,2026-10-23,No Sector-Xpert mapping
+ABSLAMC,Finance - AMC,True,False,,2021-10-11,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ACC,Cements,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ACUTAAS,CDMO,True,True,Healthcare,2021-09-14,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+ADANIPORTS,Liquid Handling Terminals,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ADVANIHOTR,Hotels,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+AEGISLOG,Liquid Handling Terminals,True,True,Oil Gas & Consumable Fuels,2021-07-12,2026-12-01,209.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+ALLCARGO,Logistics,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ALPEXSOLAR,Solar,False,False,,,,,,No historical price rows
+AMBER,Consumer Electronics EMS | Contract Manufacturing,True,True,Consumer Durables,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+AMBUJACEM,Cements,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ANANTRAJ,Data Centre,True,True,Realty,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+ANDHRAPAP,Paper,True,False,,2021-07-12,2026-12-01,209.0,2026-10-23,No Sector-Xpert mapping
+ANTHEM,CDMO,True,False,,2025-07-21,2026-12-01,72.0,2026-10-23,No Sector-Xpert mapping
+APARINDS,Cables - Power | Transmission,True,True,Capital Goods,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+APLAPOLLO,Steel Pipes,True,True,Capital Goods,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+APOLLOHOSP,Hospitals,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+APOLLOTYRE,Tubes & Tyres,True,True,Automobile & Auto Components,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+APTUS,Affordable Housing Finance,True,False,,2021-08-24,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ARMANFIN,Micro Finance,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ARTEMISMED,Hospitals,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ARVINDFASN,Middle Class Apparel,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ASALCBR,Alcoholic Beverages,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ASHAPURMIN,Mining / Minerals,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ASIANHOTNR,Hotels,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ASIANPAINT,Paints,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ASTERDM,Hospitals,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+AUBANK,Small Finance Banks,True,True,Banking,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+AVALON,Consumer Electronics EMS,True,False,,2023-04-18,2026-12-01,190.0,2026-10-23,No Sector-Xpert mapping
+AWFIS,Co-Working,True,False,,2024-05-30,2026-12-01,132.0,2026-10-23,No Sector-Xpert mapping
+AXISBANK,Private Large Banks,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+BAJAJHIND,Sugar,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+BALKRISIND,Tubes & Tyres,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+BALRAMCHIN,Sugar,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+BANKBARODA,PSU Banks,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+BANKINDIA,PSU Banks,True,True,Banking,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+BBL,Transformer / CRGO | Transmission,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+BBOX,Data Centre,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+BENARAS,Hotels,True,False,,2026-08-17,2026-12-01,16.0,2026-10-23,No Sector-Xpert mapping
+BERGEPAINT,Paints,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+BESTAGRO,Agrochemical Domestic,True,False,,2021-07-12,2026-12-01,161.0,2026-10-23,No Sector-Xpert mapping
+BEWLTD,Heavy Engineering Equipment,False,False,,,,,,No historical price rows
+BIRLACORPN,Cements,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+BLUEJET,CDMO,True,False,,2023-11-01,2026-12-01,162.0,2026-10-23,No Sector-Xpert mapping
+BLUESTONE,"Diamonds, Gems & Jewellery",True,False,,2025-08-19,2026-12-01,68.0,2026-10-23,No Sector-Xpert mapping
+BOROLTD,Opalware / Kitchenware,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+CANBK,PSU Banks,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+CANTABIL,Middle Class Apparel,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+CARERATING,Credit Ratings,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+CEATLTD,Tubes & Tyres,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+CELLO,Opalware / Kitchenware,True,False,,2023-11-06,2026-12-01,161.0,2026-10-23,No Sector-Xpert mapping
+CENTRALBK,PSU Banks,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+CGPOWER,Transformer / CRGO,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+CHALET,Hotels,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+CHOLAFIN,Commercial Vehicle Finance,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+COALINDIA,Mining / Minerals,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+COHANCE,CDMO,True,True,Healthcare,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+CONCORDBIO,CDMO,True,False,,2023-08-18,2026-12-01,173.0,2026-10-23,No Sector-Xpert mapping
+COSMOFIRST,Polyester Films,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+CRAMC,Finance - AMC,True,False,,2025-10-16,2026-12-01,60.0,2026-10-23,No Sector-Xpert mapping
+CREDITACC,Micro Finance,True,True,Financial Services,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+CRISIL,Credit Ratings,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+CSBBANK,Gold Loan Finance,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+DALBHARAT,Cements,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+DALMIASUG,Sugar,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+DCMSHRIRAM,Sugar,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+DECNGOLD,Mining / Minerals,True,False,,2026-04-20,2026-12-01,33.0,2026-10-23,No Sector-Xpert mapping
+DELHIVERY,Logistics,True,True,Services,2022-05-24,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+DEVYANI,QSR,True,True,Consumer Services,2021-08-16,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+DHANUKA,Agrochemical Domestic,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+DHARMAJ,Agrochemical Domestic,True,False,,2022-12-08,2026-12-01,209.0,2026-10-23,No Sector-Xpert mapping
+DIACABS,Cables - Power,True,False,,2021-07-12,2026-10-29,153.0,2026-10-23,No Sector-Xpert mapping
+DIVISLAB,CDMO,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+DIXON,Consumer Electronics EMS | Contract Manufacturing,True,True,Consumer Durables,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+DODLA,FMCG - DAIRY,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+DPABHUSHAN,"Diamonds, Gems & Jewellery",True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+DRAGARWQ,Hospitals,True,False,,2026-04-20,2026-11-16,30.0,2026-10-23,No Sector-Xpert mapping
+DREDGECORP,Shipping,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+E2E,Data Centre,True,False,,2021-07-13,2026-10-29,195.0,2026-10-23,No Sector-Xpert mapping
+ECORECO,PET Waste Recycling,True,False,,2026-08-17,2026-12-01,16.0,2026-10-23,No Sector-Xpert mapping
+EFCIL,Co-Working,True,False,,2025-08-20,2026-12-01,68.0,2026-10-23,No Sector-Xpert mapping
+EIDPARRY,Sugar,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+EIHAHOTELS,Hotels,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+EIHOTEL,Hotels,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+EMSLIMITED,Water EPC,True,False,,2023-09-21,2026-12-01,168.0,2026-10-23,No Sector-Xpert mapping
+EPACK,Consumer Electronics EMS | Contract Manufacturing,True,False,,2024-01-30,2026-12-01,149.0,2026-10-23,No Sector-Xpert mapping
+EPACKPEB,Pre-Engineered Buildings,True,False,,2025-10-06,2026-12-01,61.0,2026-10-23,No Sector-Xpert mapping
+EQUITASBNK,Small Finance Banks,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ESTER,Polyester Films,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+EVERESTIND,Pre-Engineered Buildings,True,False,,2021-07-12,2026-10-29,189.0,2026-10-23,No Sector-Xpert mapping
+FEDFINA,Gold Loan Finance,True,False,,2023-11-30,2026-12-01,158.0,2026-10-23,No Sector-Xpert mapping
+FINOPB,Small Finance Banks,True,False,,2021-11-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+FLUOROCHEM,Refrigerant Gas,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+FORTIS,Hospitals,True,True,Healthcare,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+FUSION,Micro Finance,True,False,,2022-11-15,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+GANECOS,PET Waste Recycling,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+GANESHBE,Liquid Handling Terminals,True,False,,2021-09-16,2026-10-29,192.0,2026-10-23,No Sector-Xpert mapping
+GARGI,"Diamonds, Gems & Jewellery",False,False,,,,,,No historical price rows
+GENESYS,Geospatial,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+GESHIP,Shipping,True,True,Services,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+GLAND,CDMO,True,True,Healthcare,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+GLOBUSSPR,Alcoholic Beverages,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+GMBREW,Alcoholic Beverages,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+GMDCLTD,Mining / Minerals,True,True,Metals & Mining,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+GMMPFAUDLR,Heavy Engineering Equipment,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+GOCOLORS,Middle Class Apparel,True,False,,2021-11-30,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+GODAVARIB,Sugar,True,False,,2024-10-30,2026-12-01,110.0,2026-10-23,No Sector-Xpert mapping
+GOLDIAM,"Diamonds, Gems & Jewellery",True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+GOODYEAR,Tubes & Tyres,True,False,,2021-07-12,2026-12-01,80.0,2026-10-23,No Sector-Xpert mapping
+GPPL,Liquid Handling Terminals,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+GPTHEALTH,Hospitals,True,False,,2024-02-29,2026-12-01,145.0,2026-10-23,No Sector-Xpert mapping
+GRANULES,CDMO,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+GRAVITA,PET Waste Recycling,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+GRWRHITECH,Polyester Films,True,False,,2022-02-03,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+HARIOMPIPE,Steel Pipes,True,False,,2022-04-13,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+HATSUN,FMCG - DAIRY,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+HAVELLS,Cables - Power,True,True,Consumer Durables,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+HAWKINCOOK,Opalware / Kitchenware,True,False,,2026-04-23,2026-12-01,33.0,2026-10-23,No Sector-Xpert mapping
+HBLENGINE,Railways,True,True,Capital Goods,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+HCG,Hospitals,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+HDFCAMC,Finance - AMC,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+HDFCBANK,Private Large Banks,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+HEIDELBERG,Cements,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+HERANBA,Agrochemical Domestic,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+HERITGFOOD,FMCG - DAIRY,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+HIKAL,CDMO,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+HITECH,Steel Pipes,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+HLEGLAS,Heavy Engineering Equipment,True,False,,2021-07-23,2026-12-01,198.0,2026-10-23,No Sector-Xpert mapping
+HLVLTD,Hotels,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+HOMEFIRST,Affordable Housing Finance,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ICICIAMC,Finance - AMC,True,True,Financial Services,2025-12-19,2026-12-01,51.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+ICICIBANK,Private Large Banks,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ICRA,Credit Ratings,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+IDBI,PSU Banks,True,True,Banking,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+IIFL,Gold Loan Finance,True,True,Financial Services,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+INA,Solar,True,False,,2026-03-09,2026-12-01,39.0,2026-10-23,No Sector-Xpert mapping
+INDHOTEL,Hotels,True,True,Consumer Services,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+INDIACEM,Cements,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+INDIAGLYCO,Alcoholic Beverages,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+INDIANB,PSU Banks,True,True,Banking,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+INDIASHLTR,Affordable Housing Finance,True,False,,2023-12-20,2026-12-01,155.0,2026-10-23,No Sector-Xpert mapping
+INDIGOPNTS,Paints,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+INDOTECH,Transformer / CRGO,True,False,,2021-08-24,2026-12-01,194.0,2026-10-23,No Sector-Xpert mapping
+INDRAMEDCO,Hospitals,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+INFLAME,Contract Manufacturing,False,False,,,,,,No historical price rows
+INSECTICID,Agrochemical Domestic,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+INTERARCH,Pre-Engineered Buildings,True,False,,2024-08-26,2026-12-01,119.0,2026-10-23,No Sector-Xpert mapping
+IOB,PSU Banks,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+IONEXCHANG,Water EPC,True,False,,2022-02-22,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+IPL,Agrochemical Domestic,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+JAGAJITIND,Alcoholic Beverages,False,False,,,,,,No historical price rows
+JASH,Water EPC,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+JAYBEE,Transformer / CRGO,False,False,,,,,,No historical price rows
+JINDALPOLY,Polyester Films,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+JKCEMENT,Cements,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+JKLAKSHMI,Cements,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+JKPAPER,Paper,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+JKTYRE,Tubes & Tyres,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+JLHL,Hospitals,True,False,,2023-09-18,2026-12-01,168.0,2026-10-23,No Sector-Xpert mapping
+JSFB,Small Finance Banks,True,False,,2024-02-14,2026-12-01,147.0,2026-10-23,No Sector-Xpert mapping
+JTLIND,Steel Pipes,True,False,,2021-12-23,2026-12-01,205.0,2026-10-23,No Sector-Xpert mapping
+JUBLFOOD,QSR,True,True,Consumer Services,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+JUBLINGREA,Refrigerant Gas,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+JUBLPHARMA,CDMO,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+JUNIPER,Hotels,True,False,,2024-02-28,2026-12-01,145.0,2026-10-23,No Sector-Xpert mapping
+JWL,Railways,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+KALYANKJIL,"Diamonds, Gems & Jewellery",True,True,Consumer Durables,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+KAMATHOTEL,Hotels,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+KAMOPAINTS,Paints,True,False,,2023-01-24,2026-12-01,202.0,2026-10-23,No Sector-Xpert mapping
+KANSAINER,Paints,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+KAYNES,Consumer Electronics EMS,True,True,Capital Goods,2022-11-22,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+KCP,Cements,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+KEI,Cables - Power | Transmission,True,True,Capital Goods,2021-07-23,2026-12-01,198.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+KERNEX,Railways,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+KHAZANCHI,"Diamonds, Gems & Jewellery",True,False,,2026-10-27,2026-12-01,6.0,2026-10-23,No Sector-Xpert mapping
+KIMS,Hospitals,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+KIOCL,Mining / Minerals,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+KLBRENG-B,Heavy Engineering Equipment,True,False,,2026-04-20,2026-12-01,33.0,2026-10-23,No Sector-Xpert mapping
+KMCSHIL,Hospitals,True,False,,2026-08-17,2026-12-01,16.0,2026-10-23,No Sector-Xpert mapping
+KMEW,Shipping,True,False,,2024-12-06,2026-12-01,105.0,2026-10-23,No Sector-Xpert mapping
+KOTAKBANK,Private Large Banks,True,False,,2021-07-23,2026-12-01,198.0,2026-10-23,No Sector-Xpert mapping
+KOVAI,Hospitals,True,False,,2021-08-05,2026-12-01,80.0,2026-10-23,No Sector-Xpert mapping
+KRSNAA,Diagnostics,True,False,,2021-08-16,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+LALPATHLAB,Diagnostics,True,True,Healthcare,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+LAOPALA,Opalware / Kitchenware,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+LAURUSLABS,CDMO,True,True,Healthcare,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+LEMONTREE,Hotels,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+M&MFIN,Commercial Vehicle Finance,True,True,Financial Services,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+MAHABANK,PSU Banks,True,True,Banking,2021-07-23,2026-12-01,198.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+MAHLOG,Logistics,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+MANAPPURAM,Gold Loan Finance,True,True,Financial Services,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+MANIPALHOS,Hospitals,True,False,,2026-08-05,2026-12-01,18.0,2026-10-23,No Sector-Xpert mapping
+MANYAVAR,Middle Class Apparel,True,False,,2022-02-16,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+MAPMYINDIA,Geospatial,True,False,,2021-12-21,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+MAXHEALTH,Hospitals,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+MBEL,Pre-Engineered Buildings,True,False,,2025-08-06,2026-12-01,70.0,2026-10-23,No Sector-Xpert mapping
+MEDANTA,Hospitals,True,False,,2022-11-18,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+METROPOLIS,Diagnostics,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+MILKYMIST,FMCG - DAIRY,True,False,,2026-08-18,2026-12-01,16.0,2026-10-23,No Sector-Xpert mapping
+MOIL,Mining / Minerals,True,False,,2021-07-23,2026-12-01,198.0,2026-10-23,No Sector-Xpert mapping
+MOREPENLAB,CDMO,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+MOTISONS,"Diamonds, Gems & Jewellery",True,False,,2023-12-26,2026-12-01,154.0,2026-10-23,No Sector-Xpert mapping
+MRF,Tubes & Tyres,True,True,Automobile & Auto Components,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+MUTHOOTFIN,Gold Loan Finance,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+MVGJL,"Diamonds, Gems & Jewellery",True,False,,2023-10-03,2026-12-01,166.0,2026-10-23,No Sector-Xpert mapping
+MVKAGRO,Sugar,False,False,,,,,,No historical price rows
+NAM-INDIA,Finance - AMC,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+NAVINFLUOR,Refrigerant Gas,True,True,Chemicals,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+NAVKARCORP,Logistics,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+NESTLEIND,FMCG - DAIRY,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+NETWEB,Data Centre,True,True,Information Technology,2023-07-27,2026-12-01,176.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+NEULANDLAB,CDMO,True,True,Healthcare,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+NH,Hospitals,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+NUVOCO,Cements,True,False,,2021-08-23,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ONESOURCE,CDMO,True,True,Healthcare,2025-01-24,2026-12-01,98.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+OPTIEMUS,Contract Manufacturing,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ORIANA,Solar,False,False,,,,,,No historical price rows
+ORIENTCEM,Cements,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ORIENTHOT,Hotels,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ORIRAIL,Railways,True,False,,2026-08-17,2026-12-01,16.0,2026-10-23,No Sector-Xpert mapping
+ORISSAMINE,Mining / Minerals,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+PARAGMILK,FMCG - DAIRY,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+PARKHOTELS,Hotels,True,False,,2024-02-12,2026-12-01,147.0,2026-10-23,No Sector-Xpert mapping
+PDMJEPAPER,Paper,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+PENIND,Pre-Engineered Buildings,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+PGEL,Consumer Electronics EMS | Contract Manufacturing,True,True,Consumer Durables,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+PICCADIL,Alcoholic Beverages,True,False,,2025-07-02,2026-12-01,75.0,2026-10-23,No Sector-Xpert mapping
+PNB,PSU Banks,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+PNGJL,"Diamonds, Gems & Jewellery",True,False,,2024-09-17,2026-12-01,116.0,2026-10-23,No Sector-Xpert mapping
+POCL,PET Waste Recycling,True,False,,2023-03-06,2026-12-01,196.0,2026-10-23,No Sector-Xpert mapping
+POLYCAB,Cables - Power | Transmission,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+POLYPLEX,Polyester Films,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+POWERGRID,Transmission,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+POWERINDIA,Transformer / CRGO,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+PPLPHARMA,CDMO,True,True,Healthcare,2022-10-19,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+PRAJIND,Heavy Engineering Equipment,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+PRSMJOHNSN,Cements,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+PSB,PSU Banks,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+RADICO,Alcoholic Beverages,True,True,Fast Moving Consumer Goods,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+RAIN,Cements,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+RAINBOW,Hospitals,True,False,,2022-05-10,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+RAMASTEEL,Steel Pipes,True,False,,2021-07-12,2026-10-29,189.0,2026-10-23,No Sector-Xpert mapping
+RAMCOCEM,Cements,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+RBA,QSR,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+RBZJEWEL,"Diamonds, Gems & Jewellery",True,False,,2023-12-27,2026-12-01,154.0,2026-10-23,No Sector-Xpert mapping
+RENUKA,Sugar,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+RGL,"Diamonds, Gems & Jewellery",True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ROHLTD,Hotels,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+RRKABEL,Cables - Power,True,True,Capital Goods,2023-09-20,2026-12-01,167.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+RVNL,Railways,True,True,Construction,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+SAGCEM,Cements,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SAILIFE,CDMO,True,True,Healthcare,2024-12-18,2026-12-01,103.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+SAKAR,Hospitals,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SAMHI,Hotels,True,False,,2023-09-22,2026-12-01,168.0,2026-10-23,No Sector-Xpert mapping
+SAPPHIRE,QSR,True,False,,2021-11-18,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SATIN,Micro Finance,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SAYAJIHOTL,Hotels,True,False,,2026-04-22,2026-11-30,27.0,2026-10-23,No Sector-Xpert mapping
+SBIFUNDS,Finance - AMC,True,False,,2026-07-21,2026-12-01,20.0,2026-10-23,No Sector-Xpert mapping
+SBIN,PSU Banks,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SCI,Shipping,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SDBL,Alcoholic Beverages,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SEAMECLTD,Shipping,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SENCO,"Diamonds, Gems & Jewellery",True,False,,2023-07-14,2026-12-01,178.0,2026-10-23,No Sector-Xpert mapping
+SESHAPAPER,Paper,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SHALBY,Hospitals,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SHALPAINTS,Paints,True,False,,2021-07-12,2026-10-29,195.0,2026-10-23,No Sector-Xpert mapping
+SHILCTECH,Transformer / CRGO | Transmission,True,False,,2025-11-24,2026-12-01,54.0,2026-10-23,No Sector-Xpert mapping
+SHILPAMED,CDMO,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SHOPERSTOP,Middle Class Apparel,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SHREECEM,Cements,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SHRINGARMS,"Diamonds, Gems & Jewellery",True,False,,2025-09-17,2026-12-01,64.0,2026-10-23,No Sector-Xpert mapping
+SHRIRAMFIN,Commercial Vehicle Finance,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SIEMENS,Transformer / CRGO,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SINCLAIR,Hotels,True,False,,2024-04-10,2026-12-01,139.0,2026-10-23,No Sector-Xpert mapping
+SIRCA,Paints,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SKIPPER,Transmission,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SKYGOLD,"Diamonds, Gems & Jewellery",True,False,,2023-01-06,2026-12-01,205.0,2026-10-23,No Sector-Xpert mapping
+SMARTWORKS,Co-Working,True,False,,2025-07-17,2026-12-01,73.0,2026-10-23,No Sector-Xpert mapping
+SOLEX,Solar,True,False,,2021-07-12,2026-12-01,208.0,2026-10-23,No Sector-Xpert mapping
+SPANDANA,Micro Finance,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SPECIALITY,QSR,True,False,,2021-07-12,2026-10-29,195.0,2026-10-23,No Sector-Xpert mapping
+SRAMSET,Finance - AMC,False,False,,,,,,No historical price rows
+SRF,Refrigerant Gas,True,True,Chemicals,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+STARCEMENT,Cements,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+STOVEKRAFT,Opalware / Kitchenware,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SULA,Alcoholic Beverages,True,False,,2022-12-22,2026-12-01,207.0,2026-10-23,No Sector-Xpert mapping
+SUNDARMFIN,Commercial Vehicle Finance,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SUPRIYA,CDMO,True,False,,2021-12-28,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SURAKSHA,Diagnostics,True,False,,2024-12-06,2026-12-01,105.0,2026-10-23,No Sector-Xpert mapping
+SURYODAY,Small Finance Banks,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SWSOLAR,Solar,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+SYNGENE,CDMO,True,True,Healthcare,2021-07-12,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+SYRMA,Consumer Electronics EMS,True,True,Capital Goods,2022-08-26,2026-12-01,210.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+TAJGVK,Hotels,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+TARIL,Transformer / CRGO | Transmission,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+TBZ,"Diamonds, Gems & Jewellery",True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+TCIEXP,Logistics,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+TECHNOE,Data Centre | Transmission,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+THANGAMAYL,"Diamonds, Gems & Jewellery",True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+THERMAX,Heavy Engineering Equipment,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+THYROCARE,Diagnostics,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+TI,Alcoholic Beverages,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+TITAGARH,Railways,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+TITAN,"Diamonds, Gems & Jewellery",True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+TNPL,Paper,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+TRENT,Middle Class Apparel,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+TRIVENI,Sugar,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+TTKPRESTIG,Opalware / Kitchenware,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+TVSSCS,Logistics,True,False,,2023-08-23,2026-12-01,172.0,2026-10-23,No Sector-Xpert mapping
+TVSSRICHAK,Tubes & Tyres,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+UBL,Alcoholic Beverages,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+UCOBANK,PSU Banks,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+UJJIVANSFB,Small Finance Banks,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+ULTRACEMCO,Cements,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+UNIONBANK,PSU Banks,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+UNITDSPR,Alcoholic Beverages,True,True,Fast Moving Consumer Goods,2021-07-12,2026-12-01,209.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+UNIVCABLES,Cables - Power,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+UPHOT,Hotels,True,False,,2026-08-18,2026-12-01,13.0,2026-10-23,No Sector-Xpert mapping
+UTIAMC,Finance - AMC,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+VADILALIND,FMCG - DAIRY,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+VAIBHAVGBL,"Diamonds, Gems & Jewellery",True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+VEDL,Mining / Minerals,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+VHLTD,Hotels,True,False,,2026-09-15,2026-10-29,1.0,2026-10-23,No Sector-Xpert mapping
+VIJAYA,Diagnostics,True,False,,2021-09-14,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+VILAS,Transformer / CRGO,False,False,,,,,,No historical price rows
+VMARCIND,Cables - Power,False,False,,,,,,No historical price rows
+VOLTAMP,Transformer / CRGO | Transmission,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+VPRPL,Water EPC,True,False,,2023-09-06,2026-12-01,161.0,2026-10-23,No Sector-Xpert mapping
+VRLLOG,Logistics,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+WAAREEENER,Solar,True,True,Capital Goods,2024-10-28,2026-12-01,110.0,2026-10-23,Sector data missing 2026-10-30 | Sector data missing 2026-11-06 | Sector data missing 2026-11-13 | Sector data missing 2026-11-20 | Sector data missing 2026-11-27 | Sector data missing 2026-12-01 | Sector history ends 2026-10-23
+WAAREERTL,Solar,True,False,,2025-04-09,2026-12-01,87.0,2026-10-23,No Sector-Xpert mapping
+WABAG,Water EPC,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+WEBELSOLAR,Solar,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+WELENT,Water EPC,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+WESTLIFE,QSR,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+WEWORK,Co-Working,True,False,,2025-10-10,2026-12-01,61.0,2026-10-23,No Sector-Xpert mapping
+WINDLAS,CDMO,True,False,,2021-08-16,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+WSTCSTPAPR,Paper,True,False,,2021-07-12,2026-12-01,210.0,2026-10-23,No Sector-Xpert mapping
+YATHARTH,Hospitals,True,False,,2023-08-07,2026-12-01,174.0,2026-10-23,No Sector-Xpert mapping

@@ -1,0 +1,43 @@
+{
+  "proxy_revision": {
+    "common": 35552,
+    "revised": 6310,
+    "weekly_signal_changes": 1
+  },
+  "sector_xpert": {
+    "stocks": 200,
+    "observations": 35412,
+    "sessions": 961,
+    "orders": 707,
+    "purchases": 113,
+    "closed": 96,
+    "sha256": "2076d2b5eaddc7a1ae16e39774e590242a841e6b148f66c7f2cf17cf19a51da6"
+  },
+  "official_nifty": {
+    "stocks": 124,
+    "observations": 1609,
+    "sessions": 57,
+    "orders": 60,
+    "purchases": 13,
+    "closed": 4,
+    "sha256": "ab33d67bec2c7d63b6d98f49acb3ce3de80ce8d44de701bc146532f662ef991e"
+  },
+  "sector_five": {
+    "stocks": 200,
+    "observations": 35412,
+    "sessions": 961,
+    "orders": 800,
+    "purchases": 213,
+    "closed": 189,
+    "sha256": "1e3835f0a3f42cfe1fdcccbeddd4e058c5edfb976490c78dedec8e3f69acf609"
+  },
+  "sector_compound": {
+    "stocks": 200,
+    "observations": 35412,
+    "sessions": 961,
+    "orders": 650,
+    "purchases": 44,
+    "closed": 39,
+    "sha256": "3d2d307db22ea08792af983e01ceb2f399cbf9b5b9f85b9c13e5dba87469f7da"
+  }
+}

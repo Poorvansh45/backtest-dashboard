@@ -1,0 +1,417 @@
+{
+  "configuration": {
+    "starting_capital": 2500000.0,
+    "fixed_budget": 100000.0,
+    "position_limit": null,
+    "entry_allocation": "S2 full allocation at confirmation",
+    "period_start": "2022-12-01",
+    "requested_period_end": "2026-12-01",
+    "actual_period_end": "2026-12-01",
+    "execution": "weekly Friday-close signal and same-close fill; alphabetical priority; exits first",
+    "allowlist_fixed_for_full_period": true
+  },
+  "coverage": {
+    "indexes": 46,
+    "index_memberships": 355,
+    "unique_allowlist_symbols": 343,
+    "symbols_with_price_data": 332,
+    "symbols_missing_price_data": 11,
+    "symbols_with_sector_mapping": 50,
+    "symbols_missing_sector_mapping": 293,
+    "sector_history_through": "2026-10-23",
+    "benchmark_and_price_data_through": "2026-12-01"
+  },
+  "stockscans_only": {
+    "final": 7976744.867425534,
+    "profit": 5476744.867425534,
+    "cagr": 33.67651554243347,
+    "drawdown": -18.236271366670888,
+    "used": 83.71580430935173,
+    "closed": 126,
+    "wins": 50,
+    "losses": 76,
+    "winrate": 39.682539682539684,
+    "avgwin": 93180.01129325561,
+    "avgloss": -10035.41666659305,
+    "peak": 30,
+    "starting_capital": 2500000.0,
+    "total_return_pct": 219.06979469702134,
+    "realized_pnl": 3896308.898001709,
+    "unrealized_pnl": 1580435.969423828,
+    "available_cash": 5212644.647425534,
+    "invested_capital": 1183664.2505761718,
+    "open_positions": 12,
+    "peak_holdings": 30,
+    "profit_factor": 6.108629172597432,
+    "years_elapsed": 3.997344230203221
+  },
+  "original_universe_comparison": {
+    "final": 11024393.132521287,
+    "profit": 8524393.132521287,
+    "cagr": 44.94749206547326,
+    "drawdown": -22.268568090387586,
+    "used": 134.93917738737642,
+    "closed": 251,
+    "wins": 84,
+    "losses": 167,
+    "winrate": 33.46613545816733,
+    "avgwin": 70953.09852320717,
+    "avgloss": -11132.168300665668,
+    "peak": 64,
+    "starting_capital": 2500000.0,
+    "total_return_pct": 340.9757253008514,
+    "realized_pnl": 4100988.169738236,
+    "unrealized_pnl": 4423404.96278305,
+    "available_cash": 3921870.2325212862,
+    "invested_capital": 2679117.937216949,
+    "open_positions": 27,
+    "peak_holdings": 64,
+    "profit_factor": 3.205932817794866,
+    "years_elapsed": 3.997344230203221
+  },
+  "reconciliation": {
+    "realized_plus_unrealized": 5476744.867425537,
+    "total_profit": 5476744.867425534,
+    "cash_never_negative": true,
+    "all_selected_symbols_allowlisted": true,
+    "starting_equity_exact": true,
+    "all_entries_have_stock_and_sector_confirmation": true,
+    "all_exits_below_stock_ema40": true,
+    "all_entries_requested_full_budget": true
+  },
+  "limitations": [
+    "Only symbols with an exact Sector-Xpert stock mapping can receive confirmed entries.",
+    "Weekly Sector-Xpert data ends before the requested end date; later sector-confirmed entries cannot be verified.",
+    "The allowlist is fixed retrospectively for the complete test window.",
+    "The displayed result is a replay on supplied data and does not include fees, slippage, tax, or interest."
+  ],
+  "yearly_performance": [
+    {
+      "year": 2022,
+      "ending_equity": 2482430.4426712035,
+      "realized_pnl": -54438.71362304689,
+      "return_pct": -0.7027822931518601
+    },
+    {
+      "year": 2023,
+      "ending_equity": 4595432.876223754,
+      "realized_pnl": -61543.52635192871,
+      "return_pct": 85.11829363802306
+    },
+    {
+      "year": 2024,
+      "ending_equity": 7840034.177380371,
+      "realized_pnl": 1574780.9191894531,
+      "return_pct": 70.6049111922364
+    },
+    {
+      "year": 2025,
+      "ending_equity": 7071131.311212158,
+      "realized_pnl": 2346193.117008972,
+      "return_pct": -9.807391763502881
+    },
+    {
+      "year": 2026,
+      "ending_equity": 7976744.867425534,
+      "realized_pnl": 91317.10177825924,
+      "return_pct": 12.80719472395333
+    }
+  ],
+  "monthly_performance": [
+    {
+      "month": "2022-12",
+      "equity": 2482430.4426712035,
+      "return_pct": -0.7027822931518601
+    },
+    {
+      "month": "2023-01",
+      "equity": 2466679.128189087,
+      "return_pct": -0.6345118159752916
+    },
+    {
+      "month": "2023-02",
+      "equity": 2424148.771951294,
+      "return_pct": -1.724194920683364
+    },
+    {
+      "month": "2023-03",
+      "equity": 2489534.9385910034,
+      "return_pct": 2.697283574187459
+    },
+    {
+      "month": "2023-04",
+      "equity": 2682857.5083450316,
+      "return_pct": 7.765408982909983
+    },
+    {
+      "month": "2023-05",
+      "equity": 2776257.577283478,
+      "return_pct": 3.4813652476110013
+    },
+    {
+      "month": "2023-06",
+      "equity": 3009559.1432495117,
+      "return_pct": 8.403455352090038
+    },
+    {
+      "month": "2023-07",
+      "equity": 3266945.155393219,
+      "return_pct": 8.552282905655083
+    },
+    {
+      "month": "2023-08",
+      "equity": 3695042.6750877383,
+      "return_pct": 13.103908983222334
+    },
+    {
+      "month": "2023-09",
+      "equity": 3844344.595565796,
+      "return_pct": 4.040600707663344
+    },
+    {
+      "month": "2023-10",
+      "equity": 3888953.0119682313,
+      "return_pct": 1.160364667982372
+    },
+    {
+      "month": "2023-11",
+      "equity": 4312583.175914764,
+      "return_pct": 10.893167457740272
+    },
+    {
+      "month": "2023-12",
+      "equity": 4595432.876223754,
+      "return_pct": 6.558707131462871
+    },
+    {
+      "month": "2024-01",
+      "equity": 5115120.8023788445,
+      "return_pct": 11.308791579655008
+    },
+    {
+      "month": "2024-02",
+      "equity": 5071565.243087769,
+      "return_pct": -0.8515059755933807
+    },
+    {
+      "month": "2024-03",
+      "equity": 4948925.837287903,
+      "return_pct": -2.418176636237024
+    },
+    {
+      "month": "2024-04",
+      "equity": 5411173.185110473,
+      "return_pct": 9.3403571405283
+    },
+    {
+      "month": "2024-05",
+      "equity": 5469274.53453064,
+      "return_pct": 1.0737292530211384
+    },
+    {
+      "month": "2024-06",
+      "equity": 6034784.660751343,
+      "return_pct": 10.339764856386635
+    },
+    {
+      "month": "2024-07",
+      "equity": 6859680.335835265,
+      "return_pct": 13.669015904557913
+    },
+    {
+      "month": "2024-08",
+      "equity": 7182762.368081665,
+      "return_pct": 4.7098700876570865
+    },
+    {
+      "month": "2024-09",
+      "equity": 7365613.651493836,
+      "return_pct": 2.545695848504126
+    },
+    {
+      "month": "2024-10",
+      "equity": 7339822.253826905,
+      "return_pct": -0.3501595235272825
+    },
+    {
+      "month": "2024-11",
+      "equity": 7497728.495788574,
+      "return_pct": 2.1513632960163065
+    },
+    {
+      "month": "2024-12",
+      "equity": 7840034.177380371,
+      "return_pct": 4.565458482313245
+    },
+    {
+      "month": "2025-01",
+      "equity": 6828517.5267303465,
+      "return_pct": -12.90194185081993
+    },
+    {
+      "month": "2025-02",
+      "equity": 6536976.936520386,
+      "return_pct": -4.269456570459407
+    },
+    {
+      "month": "2025-03",
+      "equity": 6732177.487484741,
+      "return_pct": 2.9860982050253337
+    },
+    {
+      "month": "2025-04",
+      "equity": 6654467.774105835,
+      "return_pct": -1.1543028020780777
+    },
+    {
+      "month": "2025-05",
+      "equity": 6570604.747059631,
+      "return_pct": -1.260251456510697
+    },
+    {
+      "month": "2025-06",
+      "equity": 6674908.415554809,
+      "return_pct": 1.5874287453046865
+    },
+    {
+      "month": "2025-07",
+      "equity": 6764906.580021667,
+      "return_pct": 1.3483056075665578
+    },
+    {
+      "month": "2025-08",
+      "equity": 6776608.340473938,
+      "return_pct": 0.17297741386153032
+    },
+    {
+      "month": "2025-09",
+      "equity": 6878040.438246154,
+      "return_pct": 1.4967974047784827
+    },
+    {
+      "month": "2025-10",
+      "equity": 7114469.84193573,
+      "return_pct": 3.4374529462618764
+    },
+    {
+      "month": "2025-11",
+      "equity": 7084971.854910278,
+      "return_pct": -0.41461960878065307
+    },
+    {
+      "month": "2025-12",
+      "equity": 7071131.311212158,
+      "return_pct": -0.19535072236775974
+    },
+    {
+      "month": "2026-01",
+      "equity": 6959088.511019897,
+      "return_pct": -1.5845102468201033
+    },
+    {
+      "month": "2026-02",
+      "equity": 7149246.232521361,
+      "return_pct": 2.7325090232771743
+    },
+    {
+      "month": "2026-03",
+      "equity": 6942672.322039794,
+      "return_pct": -2.889450212833322
+    },
+    {
+      "month": "2026-04",
+      "equity": 7175621.461463621,
+      "return_pct": 3.355323838118074
+    },
+    {
+      "month": "2026-05",
+      "equity": 7364407.076098631,
+      "return_pct": 2.6309305145049144
+    },
+    {
+      "month": "2026-06",
+      "equity": 7619844.053050535,
+      "return_pct": 3.46853418493025
+    },
+    {
+      "month": "2026-07",
+      "equity": 7661628.170355223,
+      "return_pct": 0.5483592185585584
+    },
+    {
+      "month": "2026-08",
+      "equity": 7850453.600355223,
+      "return_pct": 2.464560088293144
+    },
+    {
+      "month": "2026-09",
+      "equity": 7767003.320355222,
+      "return_pct": -1.0629994679062227
+    },
+    {
+      "month": "2026-10",
+      "equity": 7833979.757425534,
+      "return_pct": 0.8623201807418379
+    },
+    {
+      "month": "2026-11",
+      "equity": 7973116.477425534,
+      "return_pct": 1.7760668818185055
+    },
+    {
+      "month": "2026-12",
+      "equity": 7976744.867425534,
+      "return_pct": 0.045507801250277424
+    }
+  ],
+  "comparison": {
+    "original_universe": {
+      "final": 11024393.132521287,
+      "profit": 8524393.132521287,
+      "cagr": 44.94749206547326,
+      "drawdown": -22.268568090387586,
+      "used": 134.93917738737642,
+      "closed": 251,
+      "wins": 84,
+      "losses": 167,
+      "winrate": 33.46613545816733,
+      "avgwin": 70953.09852320717,
+      "avgloss": -11132.168300665668,
+      "peak": 64,
+      "starting_capital": 2500000.0,
+      "total_return_pct": 340.9757253008514,
+      "realized_pnl": 4100988.169738236,
+      "unrealized_pnl": 4423404.96278305,
+      "available_cash": 3921870.2325212862,
+      "invested_capital": 2679117.937216949,
+      "open_positions": 27,
+      "peak_holdings": 64,
+      "profit_factor": 3.205932817794866,
+      "years_elapsed": 3.997344230203221
+    },
+    "stockscans_only": {
+      "final": 7976744.867425534,
+      "profit": 5476744.867425534,
+      "cagr": 33.67651554243347,
+      "drawdown": -18.236271366670888,
+      "used": 83.71580430935173,
+      "closed": 126,
+      "wins": 50,
+      "losses": 76,
+      "winrate": 39.682539682539684,
+      "avgwin": 93180.01129325561,
+      "avgloss": -10035.41666659305,
+      "peak": 30,
+      "starting_capital": 2500000.0,
+      "total_return_pct": 219.06979469702134,
+      "realized_pnl": 3896308.898001709,
+      "unrealized_pnl": 1580435.969423828,
+      "available_cash": 5212644.647425534,
+      "invested_capital": 1183664.2505761718,
+      "open_positions": 12,
+      "peak_holdings": 30,
+      "profit_factor": 6.108629172597432,
+      "years_elapsed": 3.997344230203221
+    }
+  }
+}
